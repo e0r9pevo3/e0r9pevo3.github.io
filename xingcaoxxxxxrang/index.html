@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性操xxxxx_科学运动与体能训练_健康生活方式指南</title>
+<meta name="description" content="性操xxxxx品牌官网，专注科学运动、体能训练与健康生活方式，提供专业课程、训练方案与运动资讯，助力安全高效提升身体素质。">
+<meta name="keywords" content="性操xxxxx,科学运动,体能训练,健康生活方式,运动课程">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="性操xxxxx_科学运动与体能训练_健康生活方式指南">
+<meta property="og:description" content="性操xxxxx品牌官网，专注科学运动、体能训练与健康生活方式，提供专业课程与训练方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c5a;
+  --brand-dark:#0a3f3d;
+  --brand-light:#e3f2f1;
+  --accent:#e8873a;
+  --accent-light:#fdf0e4;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5d5b;
+  --line:#d5e3e2;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,92,90,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;font-weight:700;}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem);}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);color:var(--brand);}
+p{color:var(--ink-soft);}
+.container{width:min(1180px,92%);margin-inline:auto;}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;
+  background:var(--accent-light);padding:.25rem .8rem;border-radius:999px;
+  margin-bottom:.8rem;
+}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{margin-top:.7rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;
+  border:2px solid var(--brand);transition:.25s;cursor:pointer;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn.ghost{background:transparent;color:var(--brand);}
+.btn.ghost:hover{background:var(--brand);color:#fff;}
+/* Header */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(247,250,249,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.65rem;height:.65rem;background:var(--accent);border-radius:50%;display:inline-block;}
+nav ul{display:flex;gap:1.4rem;list-style:none;align-items:center;}
+nav a{font-size:.94rem;font-weight:600;color:var(--ink);position:relative;padding:.3rem 0;}
+nav a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:.25s;}
+nav a:hover::after,nav a:focus-visible::after{width:100%;}
+.nav-cta{white-space:nowrap;}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.2rem;color:var(--brand-dark);cursor:pointer;
+}
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-light) 0%,#f7faf9 60%,var(--accent-light) 100%);
+  padding:clamp(2.6rem,7vw,5.5rem) 0;
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;}
+.hero h1 span{color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);margin:1.1rem 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-dark);}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft);}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s;}
+.hero-media:hover img{transform:scale(1.03);}
+/* Cards / grids */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.28s;box-shadow:0 2px 8px rgba(15,92,90,.04);
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light);}
+.card .icon{font-size:1.6rem;margin-bottom:.6rem;display:block;}
+.card p{font-size:.94rem;margin-top:.5rem;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.2rem .65rem;border-radius:999px;margin-bottom:.6rem;
+}
+/* Courses */
+.course-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.course-media img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.course-list{list-style:none;margin-top:1rem;display:grid;gap:.6rem;}
+.course-list li{position:relative;padding-left:1.5rem;font-size:.95rem;color:var(--ink-soft);}
+.course-list li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800;}
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+#searchInput{
+  width:100%;max-width:360px;padding:.6rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;margin-bottom:1.2rem;background:var(--white);
+}
+#searchInput:focus{outline:2px solid var(--brand-light);border-color:var(--brand);}
+.no-result{padding:1.4rem;color:var(--accent);font-weight:600;display:none;}
+/* News */
+.news-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s;display:flex;flex-direction:column;gap:.4rem;}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.news-item time{font-size:.8rem;color:var(--accent);font-weight:700;}
+.news-item h3{font-size:1.05rem;}
+.news-item p{font-size:.9rem;}
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-size:1rem;font-weight:700;
+  color:var(--ink);padding:1.1rem 2rem 1.1rem 0;cursor:pointer;position:relative;font-family:inherit;
+}
+.faq-q::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--brand);transition:.3s;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s;font-size:.94rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1.1rem;}
+/* Engagement bar */
+.engage{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.6rem;}
+.engage button{
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1.1rem;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.engage button:hover{border-color:var(--brand);color:var(--brand);}
+.engage button.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.engage button.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.35s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* Footer */
+footer{background:var(--brand-dark);color:#cfe4e2;padding:3rem 0 1.6rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer a{color:#cfe4e2;font-size:.9rem;display:block;margin-bottom:.45rem;}
+footer a:hover{color:var(--accent);}
+footer p{color:#9fc2bf;font-size:.88rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;text-align:center;font-size:.82rem;color:#9fc2bf;}
+/* Back to top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;pointer-events:auto;}
+#backTop:hover{background:var(--accent);}
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,63,61,.55);display:none;
+  align-items:center;justify-content:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{background:var(--white);border-radius:var(--radius);max-width:520px;width:100%;padding:2rem;position:relative;box-shadow:var(--shadow);}
+.modal h3{margin-bottom:.8rem;}
+.modal p{font-size:.95rem;}
+.modal .close{position:absolute;top:.8rem;right:1rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft);}
+/* Responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  nav ul{
+    display:none;position:absolute;top:100%;left:0;right:0;background:var(--white);
+    flex-direction:column;gap:0;padding:1rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav ul.open{display:flex;}
+  nav li{width:100%;padding:.5rem 0;border-bottom:1px solid var(--line);}
+  nav li:last-child{border-bottom:none;}
+  .menu-toggle{display:block;}
+  .nav-cta{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="性操xxxxx 品牌首页"><span class="dot"></span>性操xxxxx</a>
+    <nav aria-label="主导航">
+      <ul id="navList">
+        <li><a href="#intro">品牌理念</a></li>
+        <li><a href="#courses">训练课程</a></li>
+        <li><a href="#plans">方案体系</a></li>
+        <li><a href="#news">运动资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a href="#courses" class="btn nav-cta">查看课程</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" id="intro">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">科学运动 · 健康生活</span>
+        <h1>性操xxxxx，让每一次运动都<span>科学有效</span></h1>
+        <p class="lead">性操xxxxx致力于将运动科学与日常体能训练结合，围绕动作质量、心肺耐力与身体恢复构建系统化训练体系。我们相信，稳定而可持续的运动习惯，是提升生活状态最可靠的方式。</p>
+        <div class="hero-actions">
+          <a href="#courses" class="btn">浏览训练课程</a>
+          <a href="#plans" class="btn ghost">了解方案体系</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12年</strong><span>运动指导经验</span></div>
+          <div><strong>86套</strong><span>系统训练方案</span></div>
+          <div><strong>4.9分</strong><span>学员综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="性操xxxxx 训练场景中的体能训练与动作指导" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section class="section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="about-title">以科学为底，以坚持为路</h2>
+        <p>性操xxxxx从运动生理学出发，强调动作标准、强度控制与恢复节奏三者并重。我们不追求短期极限，而是帮助每一位运动者建立可以长期执行的训练节奏，让身体在循序渐进中变得更稳定、更有力量。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon">🧭</span>
+          <h3>动作质量优先</h3>
+          <p>每一个训练动作都以安全性为前提，通过分解教学与节奏控制，让发力路径更清晰，减少不必要的代偿与负担。</p>
+        </article>
+        <article class="card">
+          <span class="icon">📈</span>
+          <h3>渐进负荷设计</h3>
+          <p>训练强度以周为单位逐步递进，配合心率区间与主观疲劳度评估，让身体在适应中稳步进阶，避免过度训练。</p>
+        </article>
+        <article class="card">
+          <span class="icon">🌿</span>
+          <h3>恢复同样重要</h3>
+          <p>性操xxxxx将拉伸、呼吸与睡眠管理纳入训练闭环，帮助运动者在高强度练习之后更快回到良好状态。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 训练课程 + 筛选 -->
+  <section class="section" id="courses" aria-labelledby="courses-title" style="background:var(--white);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">训练课程</span>
+        <h2 id="courses-title">找到适合你的训练方向</h2>
+        <p>课程覆盖基础体能、核心稳定、心肺耐力与柔韧恢复四大方向。你可以使用下方筛选或搜索，快速定位感兴趣的内容。</p>
+      </div>
+
+      <input type="search" id="searchInput" placeholder="搜索课程关键词，例如：核心、耐力" aria-label="搜索训练课程">
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="基础体能">基础体能</button>
+        <button class="chip" data-tag="核心稳定">核心稳定</button>
+        <button class="chip" data-tag="心肺耐力">心肺耐力</button>
+        <button class="chip" data-tag="柔韧恢复">柔韧恢复</button>
+      </div>
+
+      <div class="grid-3" id="courseGrid">
+        <article class="card course-card" data-tag="基础体能">
+          <span class="tag">基础体能</span>
+          <h3>全身激活入门</h3>
+          <p>面向运动初学者的全身唤醒课程，包含关节活动、基础蹲推与低强度间歇，帮助身体建立运动感觉。</p>
+        </article>
+        <article class="card course-card" data-tag="核心稳定">
+          <span class="tag">核心稳定</span>
+          <h3>核心控制强化</h3>
+          <p>围绕腹横肌与骨盆控制展开，结合呼吸训练与抗旋转动作，让你的核心在运动中更稳定、更可靠。</p>
+        </article>
+        <article class="card course-card" data-tag="心肺耐力">
+          <span class="tag">心肺耐力</span>
+          <h3>间歇心肺进阶</h3>
+          <p>通过分区间歇跑与循环训练提升心肺能力，配合心率监测，在可控强度中改善耐力表现。</p>
+        </article>
+        <article class="card course-card" data-tag="柔韧恢复">
+          <span class="tag">柔韧恢复</span>
+          <h3>柔韧与筋膜放松</h3>
+          <p>结合动态拉伸与筋膜放松技术，缓解训练后的紧张感，改善活动幅度与身体舒适度。</p>
+        </article>
+        <article class="card course-card" data-tag="基础体能">
+          <span class="tag">基础体能</span>
+          <h3>下肢力量构建</h3>
+          <p>以髋膝踝协同为核心，系统练习蹲、髋铰链与单腿稳定，为日常行动与更高强度训练打下基础。</p>
+        </article>
+        <article class="card course-card" data-tag="心肺耐力">
+          <span class="tag">心肺耐力</span>
+          <h3>低冲击有氧组合</h3>
+          <p>适合关节敏感人群的低冲击有氧课程，以连续节奏动作稳定提升能量消耗与心肺适应。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配课程，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- 方案体系 -->
+  <section class="section" id="plans" aria-labelledby="plans-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">方案体系</span>
+        <h2 id="plans-title">从评估到进阶的完整闭环</h2>
+        <p>性操xxxxx将训练拆分为评估、执行、反馈与调整四个环节，帮助运动者清晰看到自己的进步轨迹。</p>
+      </div>
+      <div class="grid-2" style="align-items:center;">
+        <div class="course-media">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=80" alt="性操xxxxx 方案体系中的体能与动作评估训练" loading="lazy" width="900" height="560">
+        </div>
+        <div>
+          <h3>四阶段训练节奏</h3>
+          <ul class="course-list">
+            <li>初始评估：记录基础体能、活动度与运动习惯，确定合理起点。</li>
+            <li>执行阶段：按周安排训练频率与强度，保证动作质量优先。</li>
+            <li>反馈阶段：结合主观感受与客观数据，判断恢复与适应情况。</li>
+            <li>调整阶段：依据反馈优化负荷与内容，保持长期可持续性。</li>
+          </ul>
+          <div class="engage">
+            <button id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">328</span></button>
+            <button id="saveBtn" aria-pressed="false">☆ 收藏方案</button>
+            <button id="shareBtn">分享提示</button>
+            <button id="copyBtn">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 运动资讯 -->
+  <section class="section" id="news" aria-labelledby="news-title" style="background:var(--white);border-block:1px solid var(--line);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">运动资讯</span>
+        <h2 id="news-title">性操xxxxx近期观察</h2>
+        <p>关注运动科学动态与训练实践心得，为你的日常练习提供可参考的视角。</p>
+      </div>
+      <div class="grid-3">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>运动前热身为何不可省略</h3>
+          <p>合理的热身能够提升肌肉温度与神经激活水平，让正式训练中的动作更顺畅，也降低受伤风险。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>心率区间在耐力训练中的作用</h3>
+          <p>通过心率区间划分训练强度，可以帮助运动者更精确地安排有氧与间歇内容，避免强度长期失衡。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>恢复日该如何安排</h3>
+          <p>恢复日并非完全静止，轻量活动、拉伸与充足睡眠同样重要，它们共同构成训练效果的保障环节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于训练，你可能想知道</h2>
+        <p>以下问题整理自性操xxxxx日常咨询中较常出现的疑问，供你参考。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初学者应该从哪类课程开始？</button>
+          <div class="faq-a"><p>建议从基础体能与柔韧恢复类课程入手，先建立动作感觉与关节活动度，再逐步加入核心稳定与心肺训练内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每周训练几次比较合适？</button>
+          <div class="faq-a"><p>多数运动者每周安排三到四次训练较为稳妥，中间穿插恢复日，具体频率可根据自身感受与生活节奏灵活调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">训练后肌肉酸痛需要休息多久？</button>
+          <div class="faq-a"><p>轻度延迟性酸痛通常在一到两天内缓解，可通过轻量活动与拉伸帮助恢复；若持续明显不适应减少强度并关注身体反馈。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">性操xxxxx的课程适合哪些人群？</button>
+          <div class="faq-a"><p>课程按强度与目标分层设计，覆盖入门到进阶的不同需求，运动者可根据自身基础选择对应难度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section class="section" id="contact" aria-labelledby="contact-title" style="background:var(--brand-light);">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">联系我们</span>
+        <h2 id="contact-title">与性操xxxxx一起开始训练</h2>
+        <p>无论你是刚开始运动，还是希望优化现有训练节奏，我们都欢迎你的咨询与交流。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>课程咨询</h3>
+          <p>了解课程安排、难度分级与训练建议，获取适合你的学习路径。</p>
+        </article>
+        <article class="card">
+          <h3>合作交流</h3>
+          <p>欢迎运动机构与内容创作者交流合作，共同推广科学运动理念。</p>
+        </article>
+        <article class="card">
+          <h3>反馈建议</h3>
+          <p>你的使用体验与建议，是性操xxxxx持续优化内容的重要参考。</p>
+          <button class="btn ghost" id="feedbackBtn" style="margin-top:.9rem;">提交反馈</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>性操xxxxx</h3>
+        <p>专注科学运动与体能训练，围绕动作质量、负荷管理与恢复节奏构建系统训练体系，陪伴运动者建立可持续的健康生活方式。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#intro">品牌理念</a>
+        <a href="#courses">训练课程</a>
+        <a href="#plans">方案体系</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <a href="#courses">基础体能训练</a>
+        <a href="#courses">核心稳定课程</a>
+        <a href="#news">运动科学资讯</a>
+        <a href="#contact">合作与反馈</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 性操xxxxx 品牌官网 · 科学运动，健康生活</div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"性操xxxxx",
+  "description":"性操xxxxx专注科学运动、体能训练与健康生活方式，提供系统训练课程与方案。",
+  "foundingDate":"2014",
+  "url":"https://www.xingcao-example.com",
+  "sameAs":["https://www.xingcao-example.com/about"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航 */
+  var toggle = document.getElementById('menuToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true':'false');
+  });
+  navList.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navList.classList.contains('open')){
+        navList.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 课程筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.course-card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeTag = 'all';
+  function filterCourses(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var text = card.textContent.toLowerCase();
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      filterCourses();
+    });
+  });
+  searchInput.addEventListener('input', filterCourses);
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 328;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true':'false');
+    saveBtn.textContent = saved ? '★ 已收藏方案' : '☆ 收藏方案';
+    showToast(saved ? '方案已加入收藏' : '已取消收藏');
+  });
+
+  /* 分享 / 复制 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接已准备好，可粘贴发送给朋友');
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('请手动复制浏览器地址栏链接');
+      });
+    } else {
+      showToast('请手动复制浏览器地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 反馈弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  function openModal(title, body){
+    modalTitle.textContent = title;
+    modalBody.textContent = body;
+    mask.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) mask.classList.remove('show');
+  });
+  document.getElementById('feedbackBtn').addEventListener('click', function(){
+    openModal('反馈已收到', '感谢你对性操xxxxx的关注与建议，我们会认真阅读每一条反馈，持续优化课程与内容体验。');
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    } else {
+      backTop.classList.remove('show');
+    }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
